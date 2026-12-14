@@ -1,0 +1,29 @@
+{
+  "cities": {
+    "bologna": {
+      "Company Bike": false,
+      "Company Car / Kombi": false,
+      "Company E-Bike": false,
+      "Company Scooter": false,
+      "Driver Bike": false,
+      "Driver Buffer Vehicle": false,
+      "Driver Car / Kombi": false,
+      "Driver E-Bike": false,
+      "Driver E-Roller": false,
+      "Driver Scooter": true
+    },
+    "ferrara": {
+      "Company Bike": false,
+      "Company Car / Kombi": false,
+      "Company E-Bike": false,
+      "Company Scooter": false,
+      "Driver Bike": false,
+      "Driver Buffer Vehicle": false,
+      "Driver Car / Kombi": false,
+      "Driver E-Bike": false,
+      "Driver E-Roller": false,
+      "Driver Scooter": true
+    }
+  },
+  "error": false
+}
